@@ -1,0 +1,6 @@
+{
+  "name": "Neon Rhythm Snake",
+  "description": "A retro-futuristic Snake game combined with a neon-styled music player. Play Snake to the beat of AI-generated tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
